@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "in.cricaddicts.app",
+        "sha256_cert_fingerprints": ["EB:73:B0:42:70:53:71:3A:DB:AC:2E:FF:D3:42:E4:95:AA:DC:38:49:AA:99:29:06:09:F1:B8:23:3D:6B:08:9B"]
+      }
+    }]
